@@ -1,0 +1,32 @@
+/* Sunset Kart GP — page shell. The game itself is drawn on the canvas. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background: #241228 radial-gradient(120% 90% at 50% 0%, #5a2340 0%, #341635 55%, #1c0d22 100%);
+  font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
+}
+#stage {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 12px;
+}
+#game {
+  display: block;
+  width: min(1280px, 100%);
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border-radius: 14px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55), 0 0 0 3px rgba(255, 176, 102, 0.25);
+  background: #f7a65c;
+  cursor: pointer;
+  touch-action: none;
+}
+#fallback {
+  display: none;
+  color: #ffe3c2;
+  text-align: center;
+}
+</style>
